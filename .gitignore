@@ -1,0 +1,54 @@
+
+# Node dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!client/.env.production
+*/.env
+
+# Build output
+dist/
+*/dist/
+build/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+*/.venv/
+*/venv/
+*/env/
+ml_service/venv/
+ml_service/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Large trained model
+ml_service/models/placement_predictor_model.pkl
+
+# Uploaded resumes, avatars, and generated reports
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/avatars
+server/uploads/avatars/*
+!server/uploads/avatars/.gitkeep
+server/reports/*
+!server/reports/.gitkeep
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
